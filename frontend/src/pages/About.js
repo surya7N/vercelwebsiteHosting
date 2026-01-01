@@ -33,7 +33,7 @@ const About = () => {
           About Teja's Pet Care
         </h1>
         <p className="telugu-text heading-3" style={{ marginBottom: '2rem', color: 'var(--text-secondary)' }}>
-          తేజ'ఎస్ పేట కేర్
+          తేజ పేట కేర్
         </p>
         <div className="body-large" style={{ maxWidth: '800px' }}>
           <p style={{ marginBottom: '1.5rem' }}>
